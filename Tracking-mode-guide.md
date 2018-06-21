@@ -34,4 +34,8 @@ Choose a session from the scanned session list and click on **delete session** b
 ### Other features
 * Whole scan result can be viewed by clicking on **view scan list**.
 * To save a particular scan result, click on **Export scan list** to save a file on the desktop.
+
+---
+Screenshot
+![screenshot](https://github.com/Amanpreet07/DirectoryClone/blob/master/Screenshots/TrackingMode.JPG)
  
