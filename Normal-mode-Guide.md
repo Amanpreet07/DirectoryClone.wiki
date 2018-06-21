@@ -12,7 +12,7 @@ Note: All GUI nodes have tooltips. Hover over any to reveal its intended usage.
 * Choose **Tracking** if required.
 * Select **Scan type** as per needs.
 * Run Scan
-* Output the scan result to **provided output path** with **provided filename**
+* Output the scan result to **provided output path** with **provided filename**.
 ---
 ### Types of scans
 1. **Shallow Scan** - Scans only current directory(does not loop through its subfolders).
