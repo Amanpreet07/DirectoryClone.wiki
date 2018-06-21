@@ -33,4 +33,7 @@ a single file.
    * If it is already tracked, tracking option in the following node disappears and shows its tracking status.
    * If not tracked, It can be done choosing **track this directory** and running a scan on it.
    * This initial scan is saved and treated as **Base Scan**. This starts a timeline of tracking and is used to reflect changes within it.
-   
+
+---
+Screenshot
+![Screenshot](https://github.com/Amanpreet07/DirectoryClone/blob/master/Screenshots/NormalMode.JPG)   
