@@ -1,2 +1,0 @@
-### Monitor mode guide
----
