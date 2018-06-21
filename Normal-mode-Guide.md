@@ -12,13 +12,13 @@ Note: All GUI nodes have tooltips. Hover over any to reveal its intended usage.
 * Choose **Tracking** if required.
 * Select **Scan type** as per needs.
 * Run Scan
-* Output the scan result to **provided output path** with **provided filename
+* Output the scan result to **provided output path** with **provided filename**
 ---
 ### Types of scans
 1. **Shallow Scan** - Scans only current directory(does not loop through its subfolders).
 2. **Deep Scan** - Scans entire structure within.
 
-Shallow scan is intended for making a list of data items whereas deep scan is for detailed structure.
+The shallow scan is intended for making a list of data items whereas deep scan is for detailed structure.
 _Avoid deep scan for games or os folders(will simply result in buffer overflow)._
 
 ---
@@ -32,5 +32,5 @@ a single file.
  After providing a directory as an input 
    * If it is already tracked, tracking option in the following node disappears and shows its tracking status.
    * If not tracked, It can be done choosing **track this directory** and running a scan on it.
-   * This initial scan is saved and treated as **Base Scan**. This starts timeline of tracking and is used to reflect changes within it.
+   * This initial scan is saved and treated as **Base Scan**. This starts a timeline of tracking and is used to reflect changes within it.
    
